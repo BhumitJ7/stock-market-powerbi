@@ -1,0 +1,65 @@
+{
+  "name": "StockMarket Dark Theme",
+  "dataColors": [
+    "#00C49F",
+    "#0088FE",
+    "#FFBB28",
+    "#FF6B6B",
+    "#A78BFA",
+    "#F97316",
+    "#06B6D4",
+    "#84CC16"
+  ],
+  "background": "#0F172A",
+  "foreground": "#F8FAFC",
+  "tableAccent": "#00C49F",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#1E293B" } } }],
+        "border": [{ "color": { "solid": { "color": "#334155" } } }],
+        "fontFamily": [{ "value": "Segoe UI" }],
+        "fontSize": [{ "value": 12 }],
+        "fontColor": [{ "color": { "solid": { "color": "#F8FAFC" } } }]
+      }
+    },
+    "card": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#1E293B" } } }],
+        "calloutValue": [{
+          "fontSize": [{ "value": 28 }],
+          "fontColor": [{ "color": { "solid": { "color": "#00C49F" } } }],
+          "fontFamily": [{ "value": "Segoe UI" }]
+        }],
+        "label": [{
+          "fontSize": [{ "value": 11 }],
+          "fontColor": [{ "color": { "solid": { "color": "#94A3B8" } } }]
+        }]
+      }
+    },
+    "clusteredBarChart": {
+      "*": {
+        "dataPoint": [{
+          "defaultColor": [{ "color": { "solid": { "color": "#00C49F" } } }]
+        }]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "dataPoint": [{
+          "defaultColor": [{ "color": { "solid": { "color": "#0088FE" } } }]
+        }],
+        "plotArea": [{
+          "background": [{ "color": { "solid": { "color": "#1E293B" } } }]
+        }]
+      }
+    },
+    "title": {
+      "*": {
+        "fontColor": [{ "color": { "solid": { "color": "#F8FAFC" } } }],
+        "fontSize": [{ "value": 14 }],
+        "fontFamily": [{ "value": "Segoe UI Semibold" }]
+      }
+    }
+  }
+}

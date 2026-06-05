@@ -1,0 +1,13 @@
+# Power BI backup files
+*.pbix.bak
+*.pbibackup
+
+# Database cache
+.cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local settings
+local_settings.json
